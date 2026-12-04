@@ -1,2 +1,0 @@
-# hacathon
-bus pass managment
